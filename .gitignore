@@ -1,0 +1,22 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+
+# Local config (SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log

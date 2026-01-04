@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    card_view:cardCornerRadius="6dp"
+    card_view:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvEtelNev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="Zabkása" />
+
+        <TextView
+            android:id="@+id/tvKategoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reggeli"
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tvMakro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="500 kcal | F: 30g CH: 60g Zs: 15g"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/tvMegjegyzes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnModositas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Módosítás" />
+
+            <Button
+                android:id="@+id/btnTorles"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Törlés" />
+        </LinearLayout>
+
+    </LinearLayout>
+</android.support.v7.widget.CardView>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KotlinShoppingList</string>
+    <string name="large_text"></string>
+    <string name="action_settings">Settings</string>
+
+    <string-array name="meal_categories">
+        <item>Reggeli</item>
+        <item>Tízórai</item>
+        <item>Ebéd</item>
+        <item>Uzsonna</item>
+        <item>Vacsora</item>
+    </string-array>
+</resources>

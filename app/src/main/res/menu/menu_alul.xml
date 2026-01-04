@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_edzes"
+        android:icon="@drawable/ic_baseline_fitness_center_24"
+        android:title="Edzés" />
+
+    <item
+        android:id="@+id/menu_etkezes"
+        android:icon="@drawable/ic_restaurant"
+        android:title="Étkezés" />
+
+    <item
+        android:id="@+id/menu_osszegzes"
+        android:icon="@drawable/ic_summary"
+        android:title="Statisztika" />
+
+</menu>
